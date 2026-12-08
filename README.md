@@ -10,8 +10,7 @@ Two Claude skills for marketers who are tired of work that looks and reads like 
 ## Install
 
 ```bash
-npx skills add https://github.com/YOUR-USERNAME/no-slop-skills --skill "no-slop"
-npx skills add https://github.com/YOUR-USERNAME/no-slop-skills --skill "no-slop-design"
+npx skills add https://github.com/<actual-username>/no-slop-skills --skill no-slop --skill no-slop-design
 ```
 
 ## Try it
